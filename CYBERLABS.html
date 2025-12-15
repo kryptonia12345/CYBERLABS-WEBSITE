@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My CYBERLABS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to My CYBERLABS</h1>
+        <p>Hosted by DYNASTY & C¥B£R£BR@CH</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>About Me</h2>
+            <p>Hello! CYBERBREACH,WARGOD,CASPER,GOOGLE,DARKSEID,JESUSJERRY,DERRICK. This is a simple template you can customize.</p>
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+            <p>Email: <a ">CYBERLABSONDYNASTY</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 CYBERLABS | Built for DYNASTY/CYBERBREACH</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+// Set the target date
+const targetDate = new Date("JAN 1, 2026 08:00:00").getTime();
+
+const timer = setInterval(() => {
+  const now = new Date().getTime();
+  const distance = targetDate - now;
+
+  // Time calculations
+  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+  const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+  // Display result
+  document.getElementById("countdown").innerHTML =
+    `${days}d ${hours}h ${minutes}m ${seconds}s`;
+
+  // Stop when finished
+  if (distance < 0) {
+    clearInterval(timer);
+    document.getElementById("countdown").innerHTML = "EXPIRED";
+  }
+}, 1000);
+
